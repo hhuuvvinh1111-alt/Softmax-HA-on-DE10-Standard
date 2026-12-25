@@ -1,0 +1,36 @@
+# Quartus / Intel FPGA build & generated files
+db/
+incremental_db/
+output_files/
+greybox_tmp/
+simulation/
+.qsys_edit/
+soc_softmax/
+hps_isw_handoff/
+*.sopcinfo
+*.rpt
+*.summary
+*.done
+*.jdi
+*.pin
+*.qws
+*.sld
+*.smsg
+*.sof
+*.pof
+*.rbf
+*.bak
+*.tcl~
+*.log
+
+# QuestaSim / ModelSim temp & compiled library
+work/
+transcript
+vsim.wlf
+
+# Unneeded local logs / reports
+c5_pin_model_dump.txt
+Last login *.txt
+
+# Project docs (excluded per choice)
+doc/
